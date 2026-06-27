@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">PingCadence Icon</title>
+  <desc id="desc">Rounded blue square with a white P letterform representing PingCadence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)" />
+  <path
+    d="M84 58h52c36 0 58 21 58 52 0 34-24 54-63 54h-21v34H84V58Zm26 24v58h22c23 0 36-11 36-29 0-20-13-29-36-29h-22Z"
+    fill="#fff"
+  />
+</svg>
